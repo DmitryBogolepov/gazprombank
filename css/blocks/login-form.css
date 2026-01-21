@@ -1,0 +1,106 @@
+.login {
+    padding: 60px 0 101px 0;
+
+}
+
+.login .custom-input {
+    margin-bottom: 20px;
+}
+
+.login__wraper {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    margin: 0 auto;
+}
+
+.login-form {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 24px 0 #7F225505;
+    border-radius: 20px;
+
+    position: relative;
+    min-height: 424px;
+    margin: 0 0 33px;
+}
+
+.login-form__inner {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: none;
+    padding: 34px 33px 0 33px ;
+}
+
+.login-form__title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    margin: 0 auto 28px;
+    align-items: center;
+}
+
+.login-form__btn {
+    background-color: #476BF0;
+    width: 386px;
+    border-radius: 60px;
+    padding: 14px;
+    border: none;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+    margin-bottom: 28px;
+    transition-duration: 0.3s;
+}
+
+.login-form__btn:hover {
+    background-color: #3356D7;
+}
+
+.login-form__btn:focus {
+    background-color: #2143C1;
+}
+
+.login-form__btn:disabled {
+    background-color: #DBDFEB;
+    color: #777C9B;
+}
+
+.login-form__link-forgot {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #1E222E;
+    align-items: center;
+    margin: 0 auto 32px;
+    display: block;
+    border: none;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+
+.login-form__enter-inner {
+    background: linear-gradient(90deg, #F5F6FA 0%, #F7F1F7 51.5%, #F5F7FD 100%);
+    width: 450px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    color: #7E7D87;
+}
+
+.login__enter-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+}

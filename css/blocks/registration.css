@@ -1,0 +1,159 @@
+.registration {
+    text-align: center;
+    color: #476BF0;
+}
+
+
+.registration__wraper {
+    display: grid;
+    grid-template-columns: 450px 500px;
+    gap: 80px;
+    justify-content: space-between;
+    width: 1030px;
+    margin: 0 auto;
+    align-items: center;
+
+}
+
+.registration__inner {
+    display: flex;
+    flex-direction: column;
+}
+
+.registration-form {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    margin: 0 0 32px;
+    height: 712px;
+    padding:32px ;
+}
+
+.registration-form__wraper {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.registration-form__group {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.registration-form__group-name {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    margin: 0 auto 28px;
+    align-items: center;
+}
+
+
+.registration__btn {
+    border: none;
+    background-color: #476BF0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+    width: 386px;
+    padding: 14px;
+    border-radius: 60px;
+    margin: 0 auto 6px;
+}
+
+.registration__link {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    align-items: center;
+    color: #476BF0;
+    margin: 0 auto 40px;
+}
+
+.registration__title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    text-align: left;
+    margin-bottom: 32px;
+}
+
+.registration__list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.registration__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #1E222E;
+    text-align: left;
+}
+
+.registration__number {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 50%;
+    font-size: 18px;
+    text-align: center;
+    line-height: 40px;
+    color: #4F6AE8;
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+.registration__items {
+    display: flex;
+    min-height: 40px;
+    gap: 20px;
+}
+
+.registration-form__captcha-image {
+    border: 1px solid #CDCFDE;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 188px;
+}
+
+.registration__items:last-child {
+    margin-bottom: 0;
+    align-items: center;
+}
+
+
+.registration-form__captcha {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+.registration-form__row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+
+.registration-form__row {
+    display: flex;
+    justify-content: space-between;
+}
+.registration-form__row button{
+    padding: 0;
+    border: none;
+    font: inherit;
+    color: inherit;
+    background-color: transparent;
+    cursor: pointer;
+
+}

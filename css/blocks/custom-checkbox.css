@@ -1,0 +1,77 @@
+.checkbox-items__list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.custom-checkbox {
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.custom-checkbox__input {
+    position: absolute;
+    opacity: 0;
+
+}
+
+.custom-checkbox__text {
+    text-align: left;
+    padding-left: 25px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #1E222E;
+    margin-left: 8px;
+}
+
+.custom-checkbox__link {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #476BF0;
+}
+
+.custom-checkbox__text::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #999;
+    border-radius: 3px;
+}
+
+.custom-checkbox__text::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 5px;
+    width: 12px;
+    height: 7px;
+    border: 2px solid blue;
+    border-bottom: none;
+    border-left: none;
+    transform: rotate(130deg);
+    opacity: 0;
+}
+
+.custom-checkbox__input:checked+.custom-checkbox__text::before {
+    border: 1px solid blue;
+}
+
+.custom-checkbox__input:checked+.custom-checkbox__text::after {
+    opacity: 1;
+}
+
+.custom-checkbox__input:focus-visible+.custom-checkbox__text {
+    outline: 2px solid blue;
+    outline-offset: 4px;
+}
+
+.custom-checkbox__input:hover:not(:checked)+.custom-checkbox__text::before {
+    border: 1px solid blue;
+}

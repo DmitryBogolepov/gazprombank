@@ -1,0 +1,109 @@
+.forgot {
+    padding: 141px 0 104px 0;
+
+}
+
+
+.forgot .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.forgot__wraper {
+    display: flex;
+    position: relative;
+    z-index: 1;
+}
+
+.forgot-form {
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 24px 0px #7F225505;
+    border-radius: 20px;
+    height: 316px;
+    padding: 32px;
+    width: 450px;
+    box-sizing: border-box;
+}
+
+.forgot-form__inner {
+    width: 386px;
+    padding: 0;
+}
+
+.custom-list {
+    padding:28px 32px;
+    border: 1px solid rgba(205, 207, 222,0.5);
+    border-radius: 12px;
+}
+
+.forgot-form__title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 32px;
+    margin-top: 0;
+}
+
+.forgot__btn {
+    background-color: #476BF0;
+    width: 386px;
+    border-radius: 60px;
+    padding: 14px;
+    border: none;
+    margin-top: 28px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+}
+
+.forgot__btn:disabled {
+ background-color: #DBDFEB;
+    color: #777C9B;
+}
+
+.forgot__btn:hover {
+ background-color: #3356D7;
+}
+.forgot__btn:focus {
+ background-color: #2143C1;
+}
+
+.forgot__arrow-btn {
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    left: -24px;
+    top: 22px;
+    box-shadow: 2px 2px 20px 0 #101A3B1A;
+    cursor: pointer;
+    text-decoration: none;
+    z-index: 2;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.3s;
+}
+.forgot__arrow-btn svg{
+    z-index: 3;
+}
+
+.forgot__arrow-btn svg path{
+    fill: #1E222E;
+}
+
+.forgot__arrow-btn:hover svg path,
+.forgot__arrow-btn:focus svg path{
+    fill: #476BF0;
+}
+
+.forgot__arrow-btn:disabled svg path{
+    fill: #777C9B;
+}
+

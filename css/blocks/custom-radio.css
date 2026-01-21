@@ -1,0 +1,65 @@
+.custom-radio {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.custom-radio:first-child {
+    margin-bottom: 20px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+    clip: rect(0 0 0 0);
+    clip-path: inset(100%);
+}
+
+.custom-radio__input:checked + .custom-radio__text::before {
+    border-width: 6px;
+    border-color: #1919EF;
+
+}
+
+.custom-radio__input:checked + .custom-radio__text::after {
+    display: block;
+}
+
+.custom-radio__text {
+    color: #1E222E;
+    cursor: pointer;
+    user-select: none;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.custom-radio__text::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ACB5BD;
+    border-radius: 50%;
+}
+
+.custom-radio__text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border-color: #1919EF;
+    pointer-events: none;
+}
